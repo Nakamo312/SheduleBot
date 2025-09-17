@@ -1,0 +1,81 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+env/
+venv/
+pyvenv.cfg
+*.egg
+*.egg-info
+dist/
+build/
+eggs/
+.env
+Lib/
+Include/
+share/
+wheels
+*.manifest
+*.spec
+*.lib
+*.obj
+*.exp
+*.pyd
+
+# PyInstaller
+**/_MEI*
+*.pkg
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.pytest_cache/
+!/project/settings/production.py
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+*.orig
+
+# Sphinx documentation
+docs/_build/
+
+# MyPy cache
+.mypy_cache/
+
+# VS Code
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Other
+*.swp
+*.tmp
+*.bak
+*.orig
+*~
+*.pth
+*.DS_Store
+
